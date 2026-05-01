@@ -1,0 +1,8 @@
+{
+  "name": "Shopmove",
+  "description": "Premium delivery platform connecting local businesses, riders, and customers.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
